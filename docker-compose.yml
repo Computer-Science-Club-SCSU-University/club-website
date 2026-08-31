@@ -53,7 +53,7 @@ services:
 
   # Public Website (Next.js) - Using node image with pnpm pre-installed
   public-website:
-    image: node:20-alpine
+    image: node:22-alpine
     container_name: cs-club-public-website
     working_dir: /workspace
     environment:
@@ -74,7 +74,7 @@ services:
 
   # Officers Hub (Next.js) - Using node image with pnpm pre-installed
   officers-hub:
-    image: node:20-alpine
+    image: node:22-alpine
     container_name: cs-club-officers-hub
     working_dir: /workspace
     environment:
